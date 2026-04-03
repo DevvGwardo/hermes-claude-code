@@ -1,0 +1,10 @@
+name: claude-code
+version: 1.0.0
+description: Delegate coding tasks to Claude Code CLI sub-agents
+author: DevvGwardo
+requires_env: []
+provides_tools:
+  - claude_code_delegate
+  - claude_code_research
+  - claude_code_batch
+provides_hooks: []

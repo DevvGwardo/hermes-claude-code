@@ -1,0 +1,31 @@
+{
+  "name": "hermes-claude-code",
+  "version": "1.0.0",
+  "description": "MCP server + Hermes plugin for delegating coding tasks to Claude Code CLI",
+  "type": "module",
+  "main": "server.mjs",
+  "bin": {
+    "hermes-claude-code": "./server.mjs"
+  },
+  "scripts": {
+    "start": "node server.mjs"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.12.1",
+    "zod": "^3.24.4"
+  },
+  "keywords": [
+    "hermes",
+    "claude-code",
+    "mcp",
+    "ai-agent",
+    "delegation",
+    "coding-assistant"
+  ],
+  "author": "DevvGwardo",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/DevvGwardo/hermes-claude-code.git"
+  }
+}
